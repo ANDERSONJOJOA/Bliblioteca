@@ -2,7 +2,7 @@
 
 Proyecto en pareja del Tecnólogo en Análisis y Desarrollo de Software (ADSO), SENA, ficha 3312737.
 
-Integrantes: Sofía y Anderson.
+Integrantes: Sofía Soche Gamez y Anderson Jojoa Tapiero
 
 ## Descripción
 
